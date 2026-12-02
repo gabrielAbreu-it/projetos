@@ -1,0 +1,9 @@
+Files: *
+Copyright: Copyright 2016 Olivier Plathey <8973aca5d7fe7c864043ba17456b9d5a-op392@contact.gandi.net>
+License: permissive
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software to use, copy, modify, distribute, sublicense, and/or sell
+ copies of the software, and to permit persons to whom the software is furnished
+ to do so.
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+

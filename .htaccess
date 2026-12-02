@@ -1,0 +1,7 @@
+# Não lista pastas
+Options -Indexes
+
+# Arquivos iniciados por "_" são apenas incluídos por outras páginas
+<FilesMatch "^_|\.(sql|md)$">
+    Require all denied
+</FilesMatch>

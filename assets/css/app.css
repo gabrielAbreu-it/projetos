@@ -1,0 +1,8 @@
+/* Ajustes sobre o Bootstrap */
+.card { border: 0; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+.table > :not(caption) > * > * { vertical-align: middle; }
+.table thead th { white-space: nowrap; font-size: .875rem; }
+.acoes { white-space: nowrap; text-align: right; }
+.indicador { font-size: 2rem; font-weight: 600; line-height: 1.1; }
+.mensagem { white-space: pre-line; overflow-wrap: anywhere; }
+.login-caixa { max-width: 400px; }
